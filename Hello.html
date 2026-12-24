@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devboard - Task Tracker</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f3e8ff, #e9d5ff);
+            min-height: 100vh;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, #7e22ce, #9333ea);
+            color: white;
+            padding: 30px;
+            border-radius: 18px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #f3e8ff;
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            gap: 15px;
+        }
+
+        button {
+            background: #7e22ce;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px #0000000d;
+        }
+
+        .card h2 {
+            color: #7e22ce;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .board {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .column h3 {
+            margin-bottom: 15px;
+            color: #581c87;
+        }
+
+        .task {
+            background: white;
+            padding: 18px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            border-left: 4px solid #9333ea;
+        }
+
+        .task h4 {
+            margin-bottom: 10px;
+            color: #3b0764;
+        }
+
+        .task p {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #f3e8ff;
+            color: #7e22ce;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        @media (max-width: 700px) {
+            .stats, .board {
+                grid-template-columns: 1fr;
+            }
+
+            .top {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>✦ Devboard</h1>
+        <p>Manage your tasks. Stay focused. Get things done.</p>
+    </header>
+
+    <div class="top">
+        <div>
+            <h2>Dashboard</h2>
+            <p>Welcome back! Here's your task overview.</p>
+        </div>
+        <button>+ Add New Task</button>
+    </div>
+
+    <div class="stats">
+        <div class="card">
+            <h2>12</h2>
+            <p>Total Tasks</p>
+        </div>
+
+        <div class="card">
+            <h2>05</h2>
+            <p>In Progress</p>
+        </div>
+
+        <div class="card">
+            <h2>07</h2>
+            <p>Completed</p>
+        </div>
+    </div>
+
+    <h2 style="margin-bottom:20px;">My Tasks</h2>
+
+    <div class="board">
+
+        <div class="column">
+            <h3>○ To Do</h3>
+
+            <div class="task">
+                <h4>Design Homepage</h4>
+                <p>Create a clean and modern homepage.</p>
+                <span class="tag">High Priority</span>
+            </div>
+
+            <div class="task">
+                <h4>Research UI Design</h4>
+                <p>Explore dashboard design ideas.</p>
+                <span class="tag">Low Priority</span>
+            </div>
+        </div>
+
+        <div class="column">
+            <h3>◷ In Progress</h3>
+
+            <div class="task">
+                <h4>Build Dashboard</h4>
+                <p>Develop the main task dashboard.</p>
+                <span class="tag">High Priority</span>
+            </div>
+
+            <div class="task">
+                <h4>Setup Database</h4>
+                <p>Configure project database.</p>
+                <span class="tag">Medium Priority</span>
+            </div>
+        </div>
+
+        <div class="column">
+            <h3>✓ Completed</h3>
+
+            <div class="task">
+                <h4>Create Project</h4>
+                <p>Initialize Devboard project.</p>
+                <span class="tag">Completed</span>
+            </div>
+
+            <div class="task">
+                <h4>Setup Git</h4>
+                <p>Initialize Git repository.</p>
+                <span class="tag">Completed</span>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
